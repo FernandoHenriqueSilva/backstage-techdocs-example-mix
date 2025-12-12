@@ -1,0 +1,7 @@
+site_name: "Broken Service 4"
+nav: [{Home: index.md}, {API: api.md}  # ERRO: Fecha ] faltando
+plugins: [techdocs-core
+
+theme:
+  name: material
+  # ERRO: YAML mal formado

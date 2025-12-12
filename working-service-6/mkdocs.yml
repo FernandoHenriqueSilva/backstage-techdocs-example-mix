@@ -1,0 +1,3 @@
+site_name: "Working Service 6"
+nav: [{Home: index.md}]
+plugins: [techdocs-core]
